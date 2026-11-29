@@ -19,16 +19,16 @@ export const site = {
   contact: {
     phone: {
       // TODO: Replace with the official phone number.
-      display: "+91 XXXXX XXXXX",
+      display: "+91 7905554569",
       // TODO: Set to the dialable number, e.g. "tel:+919876543210". Leave empty to hide call links.
       href: "",
     },
     // TODO: Replace with the official email address.
-    email: "info@unnatigreenenergy.com",
+    email: "unnatigreenenergy@gmail.com",
     address: {
       // TODO: Replace with the registered business address.
-      lines: ["Business Address Line 1", "City, State – PIN Code", "India"],
-      short: "City, State, India",
+      lines: ["Ground Floor, House No 88, Javli Road, Near Loni Sub Post Office, Narayan Pur Safuddinpur, Loni, Ghaziabad, Uttar Pradesh - 201102"],
+      short: "Ground Floor, House No 88, Javli Road, Near Loni Sub Post Office, Narayan Pur Safuddinpur, Loni, Ghaziabad, Uttar Pradesh - 201102",
     },
     // TODO: Confirm business hours.
     hours: [

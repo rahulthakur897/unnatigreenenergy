@@ -4,7 +4,7 @@ import { CTA } from "@/components/sections/CTA";
 import { FAQ } from "@/components/sections/FAQ";
 import { Hero } from "@/components/sections/Hero";
 import { IndustriesGrid } from "@/components/sections/IndustriesGrid";
-import { LogoCloud } from "@/components/sections/LogoCloud";
+// import { LogoCloud } from "@/components/sections/LogoCloud";
 import { ProcessTimeline } from "@/components/sections/ProcessTimeline";
 import { QualitySafety } from "@/components/sections/QualitySafety";
 import { ProductsShowcase } from "@/components/sections/ProductsShowcase";
@@ -40,7 +40,7 @@ export default function HomePage() {
       <SustainabilityHighlights id="sustainability" />
       <QualitySafety id="quality-safety" />
       <Testimonials id="testimonials" />
-      <LogoCloud id="partners" />
+      {/* <LogoCloud id="partners" /> */}
       <FAQ id="faq" withSchema />
       <CTA id="home-cta" />
     </>
