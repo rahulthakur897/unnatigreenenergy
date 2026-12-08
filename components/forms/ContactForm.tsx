@@ -26,7 +26,7 @@ import { cn } from "@/lib/utils";
 
 type FieldErrors = Partial<Record<InquiryField, string | undefined>>;
 
-/** Quote / inquiry form with instant client-side validation and server-side validation. */
+/** Quote / inquiry form with instant field-level validation; submits from the browser (see lib/actions.ts). */
 export function ContactForm() {
   const [formKey, setFormKey] = useState(0);
   return <InquiryForm key={formKey} onReset={() => setFormKey((key) => key + 1)} />;
