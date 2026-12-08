@@ -1,20 +1,16 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Static export: `next build` writes the whole site as plain HTML/CSS/JS to ./out (no Node server needed).
+  output: "export",
   reactStrictMode: false,
   trailingSlash: true,
   images: {
     unoptimized: true,
   },
-  // Native / Node-only packages used by the billing backend stay out of the server bundle.
-  serverExternalPackages: ["@libsql/client", "libsql", "@react-pdf/renderer", "exceljs", "nodemailer"],
   experimental: {
-    // Two root layouts (public site + billing app) need a single global 404.
+    // The root layout lives in the (site) route group, so unmatched URLs use app/global-not-found.tsx (exported as 404.html).
     globalNotFound: true,
-    serverActions: {
-      // Logo, signature and receipt uploads go through server actions.
-      bodySizeLimit: "6mb",
-    },
   },
   turbopack: {
     rules: {

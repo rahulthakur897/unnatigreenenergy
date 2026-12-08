@@ -32,6 +32,7 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
 
 # vercel
 .vercel
@@ -40,10 +41,5 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# billing database (local SQLite)
+# old billing database (local SQLite) — holds real invoices, never commit
 /data/
-!.env.example
-
-# Express API (app/api) build output and dependencies
-/app/api/node_modules/
-/app/api/dist/

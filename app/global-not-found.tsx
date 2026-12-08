@@ -8,7 +8,6 @@ import { industries } from "@/content/industries";
 import { site } from "@/lib/site";
 import "./(site)/globals.css";
 
-// The app has two root layouts (public site and billing), so unmatched URLs render this page directly.
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-jakarta", display: "swap" });
 
