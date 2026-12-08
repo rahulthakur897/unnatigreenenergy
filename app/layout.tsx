@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Plus_Jakarta_Sans } from "next/font/google";
 import { Footer } from "@/components/layout/Footer";
 import { Header, type MenuItem } from "@/components/layout/Header";
 import { MotionProvider } from "@/components/motion/MotionProvider";
@@ -8,9 +7,6 @@ import { industries } from "@/content/industries";
 import { organizationSchema, websiteSchema } from "@/lib/seo";
 import { site } from "@/lib/site";
 import "./globals.css";
-
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
-const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-jakarta", display: "swap" });
 
 const defaultTitle = "UNNATI GREEN ENERGY | Lithium-Ion Battery Scrap Trading";
 
@@ -72,7 +68,7 @@ const industriesMenu: MenuItem[] = industries.map(({ slug, title, summary, icon:
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en-IN" data-scroll-behavior="smooth" className={`${inter.variable} ${jakarta.variable}`}>
+    <html lang="en-IN" data-scroll-behavior="smooth">
       <body className="min-h-dvh antialiased">
         <a
           href="#main"
